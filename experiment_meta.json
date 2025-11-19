@@ -1,0 +1,9 @@
+{
+  "gel_layer_thickness_cm": 0.15,
+  "temperature_C": 32.0,
+  "donor_medium": "API in gel (water-based)",
+  "receptor_medium": "PBS pH 7.4",
+  "membrane_type": "Cellulose acetate (0.45 μm)",
+  "apparatus": "Franz diffusion cell",
+  "notes": "Demo meta; replace with your real setup parameters."
+}
